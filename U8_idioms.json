@@ -1,0 +1,52 @@
+[
+  {
+    "number": 1,
+    "word": "take part in",
+    "meaning": "參加",
+    "syllables": "take part in",
+    "exampleSentence": "Over ten thousand people from around the country took part in the singing contest.",
+    "translation": "全國各地超過一萬人參加這場歌唱比賽。",
+    "bold": "took part in",
+    "image": "B2L8_ph01_114"
+  },
+  {
+    "number": 2,
+    "word": "take place",
+    "meaning": "舉行；發生",
+    "syllables": "take place",
+    "exampleSentence": "The FIFA World Cup takes place every four years.",
+    "translation": "國際足球總會的世界盃比賽每四年舉行一次。",
+    "bold": "takes place",
+    "image": "B2L8_ph02_114"
+  },
+  {
+    "number": 3,
+    "word": "come about",
+    "meaning": "發生",
+    "syllables": "come about",
+    "exampleSentence": "This book explains how extreme weather on earth has come about.",
+    "translation": "這本書解釋地球上的極端天氣如何發生。",
+    "bold": "come about",
+    "image": "B2L8_ph03_114"
+  },
+  {
+    "number": 4,
+    "word": "help (...) out",
+    "meaning": "幫忙",
+    "syllables": "help (...) out",
+    "exampleSentence": "The breakfast shop is always busy on weekends, so the owner’s sons usually help him out.",
+    "translation": "週末這家早餐店總是生意繁忙，所以老闆的兒子們通常會幫他忙。",
+    "bold": "help,out",
+    "image": "B2L8_ph04_114"
+  },
+  {
+    "number": 5,
+    "word": "hand out",
+    "meaning": "發放",
+    "syllables": "hand out",
+    "exampleSentence": "As Mrs. Brink concluded the day’s lesson, she handed out a reading list to all the students.",
+    "translation": "Brink老師結束當天的課程時，她發給所有學生一張閱讀書單。",
+    "bold": "handed out",
+    "image": "B2L8_ph05_114"
+  }
+]

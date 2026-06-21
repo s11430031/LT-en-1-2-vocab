@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧英文複習器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>龍騰高一下英文單字複習器</h1>
+        
+        <div id="loading" class="loading-text">正在初始化複習模組...</div>
+
+        <div id="setup-section" class="setup-section">
+            <div class="panel-group">
+                <h3>選擇範圍</h3>
+                <div class="options-wrapper">
+                    <label class="custom-selector"><input type="checkbox" class="unit-cb" value="U7" checked><div class="selector-box">Unit 7</div></label>
+                    <label class="custom-selector"><input type="checkbox" class="unit-cb" value="U8" checked><div class="selector-box">Unit 8</div></label>
+                    <label class="custom-selector"><input type="checkbox" class="unit-cb" value="U9" checked><div class="selector-box">Unit 9</div></label>
+                </div>
+            </div>
+
+            <div class="panel-group">
+                <h3>選擇項目</h3>
+                <div class="options-wrapper">
+                    <label class="custom-selector"><input type="checkbox" class="type-cb" value="words" checked><div class="selector-box">單字 (Words)</div></label>
+                    <label class="custom-selector"><input type="checkbox" class="type-cb" value="idioms" checked><div class="selector-box">片語 (Idioms)</div></label>
+                </div>
+            </div>
+
+            <div class="panel-group">
+                <h3>選擇複習模式</h3>
+                <div class="options-wrapper">
+                    <label class="custom-selector"><input type="radio" name="mode" value="flashcard" checked><div class="selector-box">閃卡模式</div></label>
+                    <label class="custom-selector"><input type="radio" name="mode" value="choice_zh"><div class="selector-box">看英選中</div></label>
+                    <label class="custom-selector"><input type="radio" name="mode" value="choice_en"><div class="selector-box">看中選英</div></label>
+                    <label class="custom-selector"><input type="radio" name="mode" value="spelling"><div class="selector-box">拼字挑戰</div></label>
+                </div>
+            </div>
+
+            <button class="btn" id="start-btn" style="margin-top: 15px;">開始複習 (共計 <span id="selected-count">0</span> 項)</button>
+        </div>
+
+        <div id="quiz-section" class="quiz-section">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="quiz-header">
+                <span id="quiz-source-info">—</span>
+                <span id="quiz-index">0 / 0</span>
+            </div>
+
+            <div id="mode-flashcard-area" style="display:none;">
+                <div class="flashcard-wrapper" onclick="toggleFlashcard()">
+                    <div id="flashcard" class="flashcard">
+                        <div class="card-face card-front">
+                            <div class="word-text" id="fc-front-word"></div>
+                            <div class="phonetic" id="fc-front-phone"></div>
+                            <div class="card-hint-text">點擊卡片翻面</div>
+                        </div>
+                        <div class="card-face card-back">
+                            <div class="meaning-text" id="fc-back-meaning"></div>
+                            <div class="example-text" id="fc-back-example"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-controls">
+                    <button class="btn btn-dontknow" onclick="handleFlashcardResult(false)">不認識</button>
+                    <button class="btn btn-know" onclick="handleFlashcardResult(true)">認識</button>
+                </div>
+            </div>
+
+            <div id="mode-choice-area" style="display:none;">
+                <div class="word-text" id="choice-question" style="text-align: center; font-size: 2rem; margin-bottom: 35px;"></div>
+                <div class="options-container" id="choice-options"></div>
+                
+                <div style="margin-top: 20px;">
+                    <button class="btn btn-dontknow" id="choice-skip-btn" onclick="handleChoiceSkip()">這題我不會</button>
+                    <button class="btn btn-secondary" id="choice-next-btn" style="display:none; margin-top:0;" onclick="nextQuestion()">下一題</button>
+                </div>
+            </div>
+
+            <div id="mode-spelling-area" style="display:none;">
+                <div class="word-text" id="spelling-chinese" style="text-align: center; font-size: 1.8rem; margin-bottom: 10px;"></div>
+                <div style="color: var(--text-secondary); margin-bottom: 30px; font-weight: 600; text-align: center; font-size: 0.9rem; letter-spacing: 0.5px;" id="spelling-hint"></div>
+                <input type="text" id="spelling-input" class="input-box" placeholder="鍵入對應拼寫..." autocomplete="off">
+                <div id="spelling-feedback" class="feedback"></div>
+                
+                <button class="btn" id="spelling-submit" onclick="checkSpelling()">檢查答案</button>
+                <button class="btn btn-secondary" id="spelling-next" style="display:none;" onclick="nextQuestion()">下一題</button>
+            </div>
+        </div>
+
+        <div id="result-section" class="result-section">
+            <div class="summary-box" style="text-align: center; margin-bottom: 35px;">
+                <h2 style="font-weight: 800; font-size: 1.6rem; margin-top:0; margin-bottom: 10px;">複習結果</h2>
+                <div class="score-text" id="result-score">0%</div>
+                <p id="result-text" style="font-weight: 500; color: var(--text-secondary); margin: 0;"></p>
+            </div>
+            
+            <div id="wrong-bookshelf" style="display:none;">
+                <h3 style="margin-bottom: 14px; font-weight: 700; padding-left: 2px;">需要加強的核心項目</h3>
+                <div class="review-list" id="wrong-list"></div>
+                <button class="btn" onclick="startWrongReview()">針對錯題重新複習</button>
+            </div>
+            
+            <button class="btn btn-secondary" onclick="backToSetup()">返回主選單</button>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

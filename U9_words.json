@@ -1,0 +1,432 @@
+[
+  {
+    "number": "1",
+    "word": "general",
+    "phonetic": "[`dʒɛnərəl]",
+    "meaning": "adj. 一般的；非專門的",
+    "exampleSentence": "Eagles, owls, chickens, and ducks all fall under the general term of “birds.”",
+    "translation": "老鷹、貓頭鷹、雞與鴨通全部歸類「鳥類」。",
+    "bold": "general",
+    "image": "B2L9_w1-1_114"
+  },
+  {
+    "number": "2",
+    "word": "general",
+    "phonetic": "[`dʒɛnərəl]",
+    "meaning": "adj. 普遍的；一般的",
+    "exampleSentence": "In general, the air becomes fresher the farther you move away from the big city.",
+    "translation": "一般而言，你搬離大城市愈遠，空氣就愈清新。",
+    "bold": "general",
+    "image": "B2L9_w1-2_114"
+  },
+  {
+    "number": "3",
+    "word": "derive",
+    "phonetic": "[də`raɪv]",
+    "meaning": "vi. 起源於",
+    "exampleSentence": "The English word “language” is derived from the Latin word for “tongue.”",
+    "translation": "英文字「語言」源自拉丁字「舌頭」。",
+    "bold": "derived",
+    "image": "B2L9_w2-1_114"
+  },
+  {
+    "number": "4",
+    "word": "derive",
+    "phonetic": "[də`raɪv]",
+    "meaning": "vt. 得到；獲得",
+    "exampleSentence": "Mrs. Adams derived a lot of pleasure from seeing all the guests enjoy her chocolate pudding so much.",
+    "translation": "Adams太太看見所有的客人如此喜愛她的巧克力布丁，獲得莫大樂趣。",
+    "bold": "derived",
+    "image": "B2L9_w2-2_114"
+  },
+  {
+    "number": "5",
+    "word": "feature",
+    "phonetic": "[`fitʃɚ]",
+    "meaning": "vt. 以⋯⋯為特色",
+    "exampleSentence": "This company’s latest smartphone features a better camera than any other phone on the market.",
+    "translation": "這家公司最新款的智慧型手機，以相機比市面上任何其他手機更好為特色。",
+    "bold": "features",
+    "image": "B2L9_w3-1_114"
+  },
+  {
+    "number": "6",
+    "word": "feature",
+    "phonetic": "[`fitʃɚ]",
+    "meaning": "n. [C] 特色；特點",
+    "exampleSentence": "Rain and fog are two common features of the weather in England.",
+    "translation": "雨和霧是英國天氣的兩大常見特色。",
+    "bold": "features",
+    "image": "B2L9_w3-2_114"
+  },
+  {
+    "number": "7",
+    "word": "gossip",
+    "phonetic": "[`gɑsəp]",
+    "meaning": "n. [U] 流言；八卦",
+    "exampleSentence": "Lately, lots of gossip about the actor’s affair has been going around in show business.",
+    "translation": "近來，許多關於這名演員緋聞的流言，已經在演藝界流傳。",
+    "bold": "gossip",
+    "image": "B2L9_w4-1_114"
+  },
+  {
+    "number": "8",
+    "word": "gossip",
+    "phonetic": "[`gɑsəp]",
+    "meaning": "vi. 散播流言；說八卦",
+    "exampleSentence": "Ellen didn’t feel comfortable gossiping about Bart’s new wife. To her, it was wrong to discuss other people’s private lives.",
+    "translation": "Ellen對於散播Bart新婚妻子的流言感到不舒服。對她而言，討論別人的私生活是不對的。",
+    "bold": "gossiping",
+    "image": "B2L9_w4-2_114"
+  },
+  {
+    "number": "9",
+    "word": "reveal",
+    "phonetic": "[rɪ`vil]",
+    "meaning": "vt. 洩漏；透露",
+    "exampleSentence": "Andy didn’t want to reveal his travel plans to anyone but his best friend.",
+    "translation": "Andy不想向任何人透露他的旅行計畫，除了他最好的朋友。",
+    "bold": "reveal",
+    "image": "B2L9_w5-1_114"
+  },
+  {
+    "number": "10",
+    "word": "release",
+    "phonetic": "[rɪ`lis]",
+    "meaning": "vt. 公開發行",
+    "exampleSentence": "When the final novel in the series was recently released, fans waited in line for hours to get a copy.",
+    "translation": "最近當這個系列的最後一本小說公開發行時，粉絲們為了買一本花了好幾個小時排隊。",
+    "bold": "released",
+    "image": "B2L9_w6-1_114"
+  },
+  {
+    "number": "11",
+    "word": "release",
+    "phonetic": "[rɪ`lis]",
+    "meaning": "vt. 釋放",
+    "exampleSentence": "Once the bear recovered from its injuries, the park’s staff released it from its cage and sent it back into the wild.",
+    "translation": "一旦這隻熊傷口痊癒，園區的工作人員就將牠從籠子釋放出來，送牠回到野外。",
+    "bold": "released",
+    "image": "B2L9_w6-2_114"
+  },
+  {
+    "number": "12",
+    "word": "release",
+    "phonetic": "[rɪ`lis]",
+    "meaning": "n. [U] 公開發行",
+    "exampleSentence": "Ever since the release of its first album, the band has become increasingly popular.",
+    "translation": "自從這個樂團公開發行第一張專輯後，就愈來愈受歡迎。",
+    "bold": "release",
+    "image": "B2L9_w6-3_114"
+  },
+  {
+    "number": "13",
+    "word": "release",
+    "phonetic": "[rɪ`lis]",
+    "meaning": "n. [U] 釋放；排放",
+    "exampleSentence": "The factory was fined due to its release of harmful wastes into the river.",
+    "translation": "這家工廠因為排放有害廢棄物到河川而被罰款。",
+    "bold": "release",
+    "image": "B2L9_w6-4_114"
+  },
+  {
+    "number": "14-1",
+    "word": "chase",
+    "phonetic": "[tʃes]",
+    "meaning": "vt. vi. 追逐",
+    "exampleSentence": "After chasing the fox for almost an hour, the exhausted dog gave up and left.",
+    "translation": "追逐狐狸將近一個小時後，這隻精疲力竭的狗放棄而離開。",
+    "bold": "chasing",
+    "image": "B2L9_w7-1_114"
+  },
+  {
+    "number": "14-2",
+    "word": "chase",
+    "phonetic": "[tʃes]",
+    "meaning": "vt. vi. 追逐",
+    "exampleSentence": "In his dream, Rusty was running for his life as a huge and fierce tiger chased after him.",
+    "translation": "在Rusty的夢中，有一隻巨大兇猛的老虎追逐他，Rusty拼命地逃。",
+    "bold": "chased",
+    "image": "B2L9_w7-2_114"
+  },
+  {
+    "number": "16",
+    "word": "chase",
+    "phonetic": "[tʃes]",
+    "meaning": "n. [C] 追逐",
+    "exampleSentence": "The police finally arrested a suspected car thief after a long high-speed chase.",
+    "translation": "在一番漫長的高速追逐之後，警方終於逮捕一個偷車嫌犯。",
+    "bold": "chase",
+    "image": "B2L9_w7-3_114"
+  },
+  {
+    "number": "17",
+    "word": "brand",
+    "phonetic": "[brænd]",
+    "meaning": "n. [C] 品牌",
+    "exampleSentence": "When it comes to soft drinks, Coca-Cola is the most famous brand.",
+    "translation": "說到軟式（不含酒精的）飲料，可口可樂是最知名的品牌。",
+    "bold": "brand",
+    "image": "B2L9_w8-1_114"
+  },
+  {
+    "number": "18",
+    "word": "image",
+    "phonetic": "[`ɪmɪdʒ]",
+    "meaning": "n. [C] 影像",
+    "exampleSentence": "Baby Ruth was very curious when she first noticed her own image in the mirror.",
+    "translation": "當嬰兒Ruth頭一次注意到鏡中自己的影像時，感覺非常好奇。",
+    "bold": "image",
+    "image": "B2L9_w9-1_114"
+  },
+  {
+    "number": "19",
+    "word": "image",
+    "phonetic": "[`ɪmɪdʒ]",
+    "meaning": "n. [C] 形象",
+    "exampleSentence": "The actress tried to improve her public image by participating in charity events.",
+    "translation": "這名女演員藉由參與慈善活動來設法改善她的公共形象。",
+    "bold": "image",
+    "image": "B2L9_w9-2_114"
+  },
+  {
+    "number": "20",
+    "word": "edit",
+    "phonetic": "[`ɛdɪt]",
+    "meaning": "vt. 編輯",
+    "exampleSentence": "It is important to carefully edit an essay before handing it in.",
+    "translation": "繳交一篇論文前仔細編輯是很重要的。",
+    "bold": "edit",
+    "image": "B2L9_w10-1_114"
+  },
+  {
+    "number": "21",
+    "word": "edition",
+    "phonetic": "[ɪ`dɪʃən]",
+    "meaning": "n. [C] 版本",
+    "exampleSentence": "The publisher has corrected several mistakes and added a new article in the book’s most recent edition.",
+    "translation": "出版社已經在這本書的最新版本中訂正幾個錯誤，並且加入一篇新文章。",
+    "bold": "edition",
+    "image": "B2L9_w10-2_114"
+  },
+  {
+    "number": "22",
+    "word": "modify",
+    "phonetic": "[`mɑdəˏfaɪ]",
+    "meaning": "vt. 修改",
+    "exampleSentence": "The engineer modified the design to improve the performance of the system.",
+    "translation": "那位工程師修改了設計，以改善系統的效能。",
+    "bold": "modified",
+    "image": "B2L9_w11-1_114"
+  },
+  {
+    "number": "23-1",
+    "word": "modification",
+    "phonetic": "[ˏmɑdəfə`keʃən]",
+    "meaning": "n. [C, U] 修改",
+    "exampleSentence": "Adam made a modification to the bicycle so that his child can learn to ride it safely.",
+    "translation": "Adam調整了腳踏車，這樣他的孩子可以安全地學會騎車。",
+    "bold": "modification",
+    "image": "B2L9_w11-2_114"
+  },
+  {
+    "number": "23-2",
+    "word": "modification",
+    "phonetic": "[ˏmɑdəfə`keʃən]",
+    "meaning": "n. [C, U] 修改",
+    "exampleSentence": "Most men’s suits require modification before they can fit perfectly.",
+    "translation": "大多數的男士西裝在完全合身之前，都需要修改。",
+    "bold": "modification",
+    "image": "B2L9_w11-3_114"
+  },
+  {
+    "number": "25",
+    "word": "digitally",
+    "phonetic": "[`dɪdʒɪtəlɪ]",
+    "meaning": "adv. 數位地",
+    "exampleSentence": "You can store the photos digitally on the phone and view them directly on the screen.",
+    "translation": "你可以將照片以數位的方式存在手機，並在螢幕上直接瀏覽它們。",
+    "bold": "digitally",
+    "image": "B2L9_w12-1_114"
+  },
+  {
+    "number": "26",
+    "word": "digital",
+    "phonetic": "[`dɪdʒɪtḷ]",
+    "meaning": "adj. 數位的",
+    "exampleSentence": "In the digital age, no one can live without the computer and the Internet.",
+    "translation": "在數位時代，沒有人可以沒有電腦及網路而生活。",
+    "bold": "digital",
+    "image": "B2L9_w12-2_114"
+  },
+  {
+    "number": "27-1",
+    "word": "combine",
+    "phonetic": "[kəm`baɪn]",
+    "meaning": "vt. vi. 結合",
+    "exampleSentence": "To make the sauce for the fish, simply combine some lemon juice with a splash of vinegar.",
+    "translation": "要製作魚的醬汁，只要把一些檸檬汁和一點醋結合在一起即可。",
+    "bold": "combine",
+    "image": "B2L9_w13-1_114"
+  },
+  {
+    "number": "27-2",
+    "word": "combine",
+    "phonetic": "[kəm`baɪn]",
+    "meaning": "vt. vi. 結合",
+    "exampleSentence": "When the two chemicals combine, they will release harmful gases.",
+    "translation": "當這兩種化學物質結合時，它們將會釋放有害的氣體。",
+    "bold": "combine",
+    "image": "B2L9_w13-2_114"
+  },
+  {
+    "number": "29-1",
+    "word": "combination",
+    "phonetic": "[ˏkɑmbə`neʃən]",
+    "meaning": "n. [C, U] 結合",
+    "exampleSentence": "It was a combination of hard work and dedication that allowed the foundation to become so successful worldwide.",
+    "translation": "正是努力加上奉獻，使得這個基金會變得在全世界都很成功。",
+    "bold": "combination",
+    "image": "B2L9_w13-3_114"
+  },
+  {
+    "number": "29-2",
+    "word": "combination",
+    "phonetic": "[ˏkɑmbə`neʃən]",
+    "meaning": "n. [C, U] 結合",
+    "exampleSentence": "Kelly loved the performance for its perfect combination of music, dance, and acting.",
+    "translation": "Kelly喜愛這個表演，因它完美結合了音樂、舞蹈及戲劇。",
+    "bold": "combination",
+    "image": "B2L9_w13-4_114"
+  },
+  {
+    "number": "31",
+    "word": "standard",
+    "phonetic": "[`stændɚd]",
+    "meaning": "adj. 標準的",
+    "exampleSentence": "Several standard hotel rooms are available at a cheaper rate, but they don’t have a balcony with an ocean view.",
+    "translation": "有幾間標準飯店房間可以有較優惠的價格，但它們沒有具有海景的陽臺。",
+    "bold": "standard",
+    "image": "B2L9_w14-1_114"
+  },
+  {
+    "number": "32-1",
+    "word": "standard",
+    "phonetic": "[`stændɚd]",
+    "meaning": "n. [C, U] 標準",
+    "exampleSentence": "Elsa’s parents set a really high standard for her, so she always struggles to meet their expectations.",
+    "translation": "Elsa的父母替她設定了一個很高的標準，所以她一直拚命去達到他們的期望。",
+    "bold": "standard",
+    "image": "B2L9_w14-2_114"
+  },
+  {
+    "number": "32-2",
+    "word": "standard",
+    "phonetic": "[`stændɚd]",
+    "meaning": "n. [C, U] 標準",
+    "exampleSentence": "The customer service of the bank wasn’t up to current standard, so the manager provided further training for all the staff.",
+    "translation": "這間銀行的顧客服務達不到目前的標準，所以經理對所有的員工提供進一步的訓練。",
+    "bold": "standard",
+    "image": "B2L9_w14-3_114"
+  },
+  {
+    "number": "34",
+    "word": "widespread",
+    "phonetic": "[`waɪd͵sprɛd]",
+    "meaning": "adj. 廣泛的",
+    "exampleSentence": "The typhoon has caused widespread damage in the area.",
+    "translation": "那個颱風在這個地區已經造成災情遍布。",
+    "bold": "widespread",
+    "image": "B2L9_w15-1_114"
+  },
+  {
+    "number": "35",
+    "word": "usage",
+    "phonetic": "[`jusɪdʒ]",
+    "meaning": "n. [U] （語彙的）用法",
+    "exampleSentence": "The earliest recorded usage of the word “dude” dates back to the 1880s.",
+    "translation": "「哥們」一字最早使用的紀錄回溯至1880年代。",
+    "bold": "usage",
+    "image": "B2L9_w16-1_114"
+  },
+  {
+    "number": "36",
+    "word": "constantly",
+    "phonetic": "[`kɑnstəntlɪ]",
+    "meaning": "adv. 持續地",
+    "exampleSentence": "To learn a foreign language well, you have to practice it constantly.",
+    "translation": "要學好一種外語，你必須持續地練習。",
+    "bold": "constantly",
+    "image": "B2L9_w17-1_114"
+  },
+  {
+    "number": "37",
+    "word": "constant",
+    "phonetic": "[`kɑnstənt]",
+    "meaning": "adj. 持續的；不斷的",
+    "exampleSentence": "The constant noise throughout the night made it hard for Chris to fall asleep.",
+    "translation": "整晚持續不斷的噪音讓Chris難以入眠。",
+    "bold": "constant",
+    "image": "B2L9_w17-2_114"
+  },
+  {
+    "number": "38",
+    "word": "alternative",
+    "phonetic": "[ɔl`tɝnətɪv]",
+    "meaning": "adj. 另類的；非傳統的",
+    "exampleSentence": "When doctors failed to cure his cancer, Lance started researching alternative medicines.",
+    "translation": "當醫師們無法治療Lance的癌症時，他開始研究另類療法。",
+    "bold": "alternative",
+    "image": "B2L9_w18-1_114"
+  },
+  {
+    "number": "39",
+    "word": "alternative",
+    "phonetic": "[ɔl`tɝnətɪv]",
+    "meaning": "adj. 替代的",
+    "exampleSentence": "Emma soon got tired of taking the bus to work and started looking for alternative ways to get to her office.",
+    "translation": "Emma很快就厭煩搭公車上班，並開始尋找到辦公室的替代方式。",
+    "bold": "alternative",
+    "image": "B2L9_w18-2_114"
+  },
+  {
+    "number": "40",
+    "word": "alternative",
+    "phonetic": "[ɔl`tɝnətɪv]",
+    "meaning": "n. [C] 選擇；替代方案",
+    "exampleSentence": "The weather was so bad that the teenagers had no alternative but to cancel their camping trip.",
+    "translation": "天氣非常壞以致於這些青少年別無選擇，只有取消他們的露營行程。",
+    "bold": "alternative",
+    "image": "B2L9_w18-3_114"
+  },
+  {
+    "number": "41",
+    "word": "existing",
+    "phonetic": "[ɪg`zɪstɪŋ]",
+    "meaning": "adj. 現有的；現存的",
+    "exampleSentence": "Mark’s goal is to improve his existing class score average from seventy percent to eighty percent next semester.",
+    "translation": "Mark的目標是改進他現在的班級平均分數，下學期要從七十分進步到八十分。",
+    "bold": "existing",
+    "image": "B2L9_w19-1_114"
+  },
+  {
+    "number": "42",
+    "word": "exist",
+    "phonetic": "[ɪg`zɪst]",
+    "meaning": "vi. 存在",
+    "exampleSentence": "Mike believes that aliens really exist, but his brother doesn’t think they are real.",
+    "translation": "Mike相信外星人真的存在，但他的兄弟不相信外星人是真的。",
+    "bold": "exist",
+    "image": "B2L9_w19-2_114"
+  },
+  {
+    "number": "43",
+    "word": "existence",
+    "phonetic": "[ɪg`zɪstəns]",
+    "meaning": "n. [U] 存在",
+    "exampleSentence": "Scientists have many theories about how the universe came into existence.",
+    "translation": "關於宇宙如何形成，科學家有許多的理論。",
+    "bold": "existence",
+    "image": "B2L9_w19-3_114"
+  }
+]

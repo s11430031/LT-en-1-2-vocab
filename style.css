@@ -1,0 +1,437 @@
+:root {
+    --bg-main: #0a0f1d;
+    --glass-surface: rgba(255, 255, 255, 0.03);
+    --glass-surface-hover: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-border-glow: rgba(99, 102, 241, 0.3);
+    
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-dark: #0f172a;
+    
+    --accent-glow: linear-gradient(135deg, #6366f1, #8b5cf6);
+    --accent-success: linear-gradient(135deg, #10b981, #059669);
+    --accent-danger: linear-gradient(135deg, #f43f5e, #e11d48);
+    
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    margin: 0;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* 專業不對稱流體光暈 */
+body::before, body::after {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+    opacity: 0.35;
+    pointer-events: none;
+    animation: pulseGlow 10s infinite alternate ease-in-out;
+}
+body::before {
+    background: radial-gradient(circle, #4f46e5 0%, rgba(79,70,229,0) 70%);
+    top: -15%;
+    left: -10%;
+}
+body::after {
+    background: radial-gradient(circle, #ec4899 0%, rgba(236,72,153,0) 70%);
+    bottom: -15%;
+    right: -10%;
+    animation-delay: -5s;
+}
+
+@keyframes pulseGlow {
+    0% { transform: scale(1); opacity: 0.3; }
+    100% { transform: scale(1.1); opacity: 0.4; }
+}
+
+.container {
+    width: 100%;
+    max-width: 680px;
+    background: var(--glass-surface);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid var(--glass-border);
+    padding: 50px 45px;
+    border-radius: 28px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-top: 0;
+    margin-bottom: 40px;
+    letter-spacing: -0.5px;
+    background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* 重構精緻選單面板 */
+.panel-group {
+    margin-bottom: 30px;
+}
+
+.panel-group h3 {
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--text-secondary);
+    font-weight: 700;
+}
+
+/* 膠囊化客製化排版（完全告別原生標籤） */
+.options-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.custom-selector {
+    position: relative;
+    cursor: pointer;
+}
+
+.custom-selector input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.selector-box {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--glass-border);
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    user-select: none;
+}
+
+.custom-selector:hover .selector-box {
+    background: var(--glass-surface-hover);
+    color: var(--text-primary);
+    border-color: rgba(255,255,255,0.2);
+}
+
+.custom-selector input:checked + .selector-box {
+    background: var(--accent-glow);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+}
+
+/* 專業感按鈕 */
+.btn {
+    background: var(--accent-glow);
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border-radius: 14px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.2);
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(99, 102, 241, 0.4);
+}
+
+.btn:disabled {
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.2);
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-primary);
+    border: 1px solid var(--glass-border);
+    box-shadow: none;
+    margin-top: 14px;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255,255,255,0.2);
+    box-shadow: none;
+    transform: translateY(-1px);
+}
+
+/* 頂級霧面進度條 */
+.progress-container {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    margin-bottom: 30px;
+    padding: 3px;
+}
+
+.progress-bar {
+    height: 6px;
+    background: linear-gradient(90deg, #6366f1, #a855f7);
+    border-radius: 20px;
+    width: 0%;
+    transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-weight: 700;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+/* 懸浮字卡動態重構 */
+.flashcard-wrapper {
+    perspective: 1400px;
+    width: 100%;
+    height: 320px;
+    margin-bottom: 35px;
+    cursor: pointer;
+}
+
+.flashcard {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.flashcard.flipped {
+    transform: rotateY(180deg);
+}
+
+.card-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid var(--glass-border);
+    background: rgba(255, 255, 255, 0.02);
+    box-shadow: inset 0 1px 1px rgba(255,255,255,0.05);
+    text-align: center;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.word-text {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+.phonetic {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+
+.card-hint-text {
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 12px;
+    width: 50%;
+}
+
+.meaning-text {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.example-text {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    max-width: 90%;
+}
+
+.card-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.btn-know { background: var(--accent-success); box-shadow: 0 8px 20px rgba(16, 185, 129, 0.2); }
+.btn-know:hover { background: linear-gradient(135deg, #059669, #047857); }
+.btn-dontknow { background: var(--accent-danger); box-shadow: 0 8px 20px rgba(244, 63, 94, 0.2); }
+.btn-dontknow:hover { background: linear-gradient(135deg, #e11d48, #be123c); }
+
+/* 選擇題高質感按鈕 */
+.options-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.option-btn {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--glass-border);
+    padding: 20px 26px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-align: left;
+    border-radius: 16px;
+    cursor: pointer;
+    color: var(--text-primary);
+    transition: all 0.2s ease;
+}
+
+.option-btn:hover {
+    background: var(--glass-surface-hover);
+    border-color: rgba(255,255,255,0.2);
+    transform: translateY(-1px);
+}
+
+.option-btn.correct {
+    background: rgba(16, 185, 129, 0.15);
+    border-color: #10b981;
+    color: #34d399;
+    font-weight: 700;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
+}
+
+.option-btn.wrong {
+    background: rgba(244, 63, 94, 0.15);
+    border-color: #f43f5e;
+    color: #fb7185;
+    font-weight: 700;
+    box-shadow: 0 0 20px rgba(244, 63, 94, 0.1);
+}
+
+/* 輸入框重構設計 */
+.input-box {
+    width: 100%;
+    padding: 18px;
+    font-size: 1.35rem;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.25s ease;
+}
+
+.input-box:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(99, 102, 241, 0.6);
+    box-shadow: 0 0 0 5px rgba(99, 102, 241, 0.15);
+}
+
+/* 狀態反饋層 */
+.feedback {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding: 18px;
+    border-radius: 14px;
+    display: none;
+    text-align: center;
+}
+.feedback.correct { background: rgba(16, 185, 129, 0.1); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.2); }
+.feedback.wrong { background: rgba(244, 63, 94, 0.1); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.2); }
+
+.score-text {
+    font-size: 4.5rem;
+    font-weight: 900;
+    background: linear-gradient(180deg, #ffffff 0%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    letter-spacing: -2px;
+}
+
+.review-list {
+    max-height: 260px;
+    overflow-y: auto;
+    background: rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--glass-border);
+    padding: 8px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.review-item {
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.review-item:last-child { border-bottom: none; }
+.review-item .eng { font-weight: 700; color: #fb7185; font-size: 1.05rem; }
+.review-item .zh { color: var(--text-secondary); font-size: 0.95rem; font-weight: 500; }
+
+.setup-section, .quiz-section, .result-section { display: none; }
+.active { display: block; }
+
+.loading-text {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}

@@ -1,0 +1,462 @@
+[
+  {
+    "number": "1",
+    "word": "seek",
+    "phonetic": "[sik]",
+    "meaning": "vt. 尋求；尋找",
+    "exampleSentence": "Jenny’s father is eager to make more money and is seeking new ways of growing his business.",
+    "translation": "Jenny的爸爸渴望賺更多的錢，並且正在尋找新的方法來發展他的事業。",
+    "bold": "seeking",
+    "image": "B2L7_w1-1_114"
+  },
+  {
+    "number": "2",
+    "word": "audience",
+    "phonetic": "[`ɔdɪəns]",
+    "meaning": "n. [C] 觀眾；聽眾",
+    "exampleSentence": "Though Johnny had never given a speech to an audience of over two thousand people, he wasn’t nervous at all when speaking on the stage.",
+    "translation": "雖然Johnny從來沒有對超過兩千人的觀眾演講，但是當他在臺上演說時，他一點也不緊張。",
+    "bold": "audience",
+    "image": "B2L7_w2-1_114"
+  },
+  {
+    "number": "3",
+    "word": "series",
+    "phonetic": "[`siriz]",
+    "meaning": "n. [C] 系列",
+    "exampleSentence": "Harry Potter is a series of novels that is popular among readers around the world.",
+    "translation": "《哈利波特》是一套受到全世界讀者喜愛的系列小說。",
+    "bold": "series",
+    "image": "B2L7_w3-1_114"
+  },
+  {
+    "number": "4-1",
+    "word": "technology",
+    "phonetic": "[tɛk`nɑlədʒɪ]",
+    "meaning": "n. [U, C] 科技",
+    "exampleSentence": "The rapid development in medical technology can help save millions of patients’ lives.",
+    "translation": "醫學科技的快速發展可以幫助拯救數百萬病患的生命。",
+    "bold": "technology",
+    "image": "B2L7_w4-1_114"
+  },
+  {
+    "number": "4-2",
+    "word": "technology",
+    "phonetic": "[tɛk`nɑlədʒɪ]",
+    "meaning": "n. [U, C] 科技",
+    "exampleSentence": "Our company is experimenting with new technologies in order to make better products.",
+    "translation": "我們公司正嘗試新科技，以製造出更好的產品。",
+    "bold": "technologies",
+    "image": "B2L7_w4-2_114"
+  },
+  {
+    "number": "5",
+    "word": "technological",
+    "phonetic": "[ˏtɛknə`lɑdʒɪkḷ]",
+    "meaning": "adj. 科技的",
+    "exampleSentence": "Technological advances in storing energy have reduced the time needed to charge electric car batteries.",
+    "translation": "儲存能源的科技發展已經減少電動車電池充電所需的時間。",
+    "bold": "Technological",
+    "image": "B2L7_w4-3_114"
+  },
+  {
+    "number": "7",
+    "word": "worth",
+    "phonetic": "[wɝθ]",
+    "meaning": "adj. 值得⋯⋯的",
+    "exampleSentence": "The restaurant serves excellent French cuisine. It’s worth a try.",
+    "translation": "這家餐廳提供很棒的法式料理。值得試試看。",
+    "bold": "worth",
+    "image": "B2L7_w5-1_114"
+  },
+  {
+    "number": "8",
+    "word": "worth",
+    "phonetic": "[wɝθ]",
+    "meaning": "adj. 價值⋯⋯的",
+    "exampleSentence": "The violin shown in the museum is worth six million dollars.",
+    "translation": "在博物館裡展示的那把小提琴價值六百萬元。",
+    "bold": "worth",
+    "image": "B2L7_w5-2_114"
+  },
+  {
+    "number": "9",
+    "word": "worth",
+    "phonetic": "[wɝθ]",
+    "meaning": "n. [U] 價值；意義",
+    "exampleSentence": "Leonard proved his worth to his basketball team by scoring more than thirty points in the game.",
+    "translation": "Leonard藉由在這場比賽得三十多分，來向他的籃球隊證明他的價值。",
+    "bold": "worth",
+    "image": "B2L7_w5-3_114"
+  },
+  {
+    "number": "10",
+    "word": "worthy",
+    "phonetic": "[`wɝðɪ]",
+    "meaning": "adj. 值得⋯⋯的",
+    "exampleSentence": "The scientific achievements of Einstein are worthy of our respect.",
+    "translation": "愛因斯坦的科學成就值得我們的尊敬。",
+    "bold": "worthy",
+    "image": "B2L7_w5-4_114"
+  },
+  {
+    "number": "11",
+    "word": "foundation",
+    "phonetic": "[faʊn`deʃən]",
+    "meaning": "n. [C] 基金會",
+    "exampleSentence": "Two years ago, Monica set up a foundation aimed at finding a cure for breast cancer.",
+    "translation": "兩年前，Monica設立了一個以找尋乳癌治癒方法為目標的基金會。",
+    "bold": "foundation",
+    "image": "B2L7_w6-1_114"
+  },
+  {
+    "number": "12",
+    "word": "foundation",
+    "phonetic": "[faʊn`deʃən]",
+    "meaning": "n. [C] 基礎",
+    "exampleSentence": "This course provides a solid foundation in web design. It covers all the basic skills.",
+    "translation": "這個課程在網站設計上提供一個扎實的基礎。它涵蓋所有的基本技巧。",
+    "bold": "foundation",
+    "image": "B2L7_w6-2_114"
+  },
+  {
+    "number": "13",
+    "word": "found",
+    "phonetic": "[faʊnd]",
+    "meaning": "vt. 創立；建設",
+    "exampleSentence": "Google was founded in 1998 by two students at Stanford University.",
+    "translation": "Google於1998年由兩位史丹佛大學學生所創立。",
+    "bold": "founded",
+    "image": "B2L7_w6-3_114"
+  },
+  {
+    "number": "14",
+    "word": "conference",
+    "phonetic": "[`kɑnfərəns]",
+    "meaning": "n. [C] 會議；研討會",
+    "exampleSentence": "Clara is attending a conference with two co-workers in Los Angeles.",
+    "translation": "Clara正和兩位同事參加在洛杉磯的會議。",
+    "bold": "conference",
+    "image": "B2L7_w8-1_114"
+  },
+  {
+    "number": "15",
+    "word": "increasingly",
+    "phonetic": "[ɪn`krisɪŋlɪ]",
+    "meaning": "adv. 愈來愈⋯⋯",
+    "exampleSentence": "As summer approaches, the days become increasingly warm.",
+    "translation": "隨著夏天即將到來，白天變得愈來愈暖和。",
+    "bold": "increasingly",
+    "image": "B2L7_w9-1_114"
+  },
+  {
+    "number": "16-1",
+    "word": "increase",
+    "phonetic": "[ɪn`kris]",
+    "meaning": "vt. vi. 增加",
+    "exampleSentence": "Over the last twelve months, the bakery has increased the price of its banana bread by 15%.",
+    "translation": "過去十二個月裡，這家烘焙店的香蕉麵包價格已經增加百分之十五。",
+    "bold": "increased",
+    "image": "B2L7_w9-2_114"
+  },
+  {
+    "number": "16-2",
+    "word": "increase",
+    "phonetic": "[ɪn`kris]",
+    "meaning": "vt. vi. 增加",
+    "exampleSentence": "Our global population will continue to increase with time and is set to reach around ten billion by 2050.",
+    "translation": "我們的全球人口將隨著時間持續增加，並在2050年預計會達到大約一百億人。",
+    "bold": "increase",
+    "image": "B2L7_w9-3_114"
+  },
+  {
+    "number": "18-1",
+    "word": "increase",
+    "phonetic": "[`ɪnkris]",
+    "meaning": "n. [C, U] 增加",
+    "exampleSentence": "An increase in average temperatures is causing the snow in this region to melt earlier than usual.",
+    "translation": "平均溫度的增加正造成這個地區的雪比過往還早融化。",
+    "bold": "increase",
+    "image": "B2L7_w9-4_114"
+  },
+  {
+    "number": "18-2",
+    "word": "increase",
+    "phonetic": "[`ɪnkris]",
+    "meaning": "n. [C, U] 增加",
+    "exampleSentence": "According to reports, the number of foreign tourists seeking to experience a taste of Taiwan seems to be on the increase.",
+    "translation": "根據報導，尋求體驗臺灣的外國遊客人數似乎增加當中。",
+    "bold": "increase",
+    "image": "B2L7_w9-5_114"
+  },
+  {
+    "number": "20",
+    "word": "organizer",
+    "phonetic": "[`ɔrgәˏnaɪzɚ]",
+    "meaning": "n. [C] 組織者；籌辦者",
+    "exampleSentence": "The main organizer of the parade is a woman who has been planning weddings and graduation ceremonies for years.",
+    "translation": "這個遊行的主辦人是一位多年來都在籌辦婚禮與畢業典禮的女士。",
+    "bold": "organizer",
+    "image": "B2L7_w10-1_114"
+  },
+  {
+    "number": "21",
+    "word": "organize",
+    "phonetic": "[`ɔrgәˏnaɪz]",
+    "meaning": "vt. 組織；籌辦",
+    "exampleSentence": "While organizing Jasmine’s surprise party, her friends managed to keep all the plans secret from her.",
+    "translation": "籌辦Jasmine的驚喜派對時，她的朋友們設法將所有的計畫都對她保密。",
+    "bold": "organizing",
+    "image": "B2L7_w10-2_114"
+  },
+  {
+    "number": "22",
+    "word": "organization",
+    "phonetic": "[ˏɔrgənə`zeʃən]",
+    "meaning": "n. [C] 組織；機構",
+    "exampleSentence": "Danny is the leader of an international organization that helps children with rare diseases.",
+    "translation": "Danny是一個國際組織的領導者，該組織幫助有罕見疾病的孩童。",
+    "bold": "organization",
+    "image": "B2L7_w10-3_114"
+  },
+  {
+    "number": "23",
+    "word": "broad",
+    "phonetic": "[brɔd]",
+    "meaning": "adj. 廣泛的",
+    "exampleSentence": "Our school provides numerous courses and a broad choice of club activities for students.",
+    "translation": "我們學校為學生提供許多課程以及廣泛的社團活動選擇。",
+    "bold": "broad",
+    "image": "B2L7_w11-1_114"
+  },
+  {
+    "number": "24",
+    "word": "broad",
+    "phonetic": "[brɔd]",
+    "meaning": "adj. 寬闊的",
+    "exampleSentence": "We walked down a broad street lined with trees and enjoyed the cool breeze.",
+    "translation": "我們沿著一條兩旁種有樹木的大街走下去，並享受涼爽微風。",
+    "bold": "broad",
+    "image": "B2L7_w11-2_114"
+  },
+  {
+    "number": "25",
+    "word": "broaden",
+    "phonetic": "[`brɔdṇ]",
+    "meaning": "vt. 拓展",
+    "exampleSentence": "Reading gives people opportunities to broaden their minds.",
+    "translation": "閱讀給予人們拓展眼界的機會。",
+    "bold": "broaden",
+    "image": "B2L7_w11-3_114"
+  },
+  {
+    "number": "26",
+    "word": "range",
+    "phonetic": "[rendʒ]",
+    "meaning": "n. [C] 種類；系列",
+    "exampleSentence": "A menu above the counter listed a wide range of teas for customers to choose from.",
+    "translation": "櫃檯上方的菜單列有各式各樣的茶供客人選擇。",
+    "bold": "range",
+    "image": "B2L7_w12-1_114"
+  },
+  {
+    "number": "27",
+    "word": "range",
+    "phonetic": "[rendʒ]",
+    "meaning": "n. [C] 範圍",
+    "exampleSentence": "If there is an increase in train ticket prices, it should be in the range of twenty to fifty dollars.",
+    "translation": "如果火車票的價格上漲，應該落在二十至五十元的範圍之間。",
+    "bold": "range",
+    "image": "B2L7_w12-2_114"
+  },
+  {
+    "number": "28",
+    "word": "range",
+    "phonetic": "[rendʒ]",
+    "meaning": "vi. 範圍包括⋯⋯",
+    "exampleSentence": "This camp is designed for children who range in age from six to ten.",
+    "translation": "這個營隊是為六到十歲的孩童所設計。",
+    "bold": "range",
+    "image": "B2L7_w12-3_114"
+  },
+  {
+    "number": "29",
+    "word": "field",
+    "phonetic": "[fild]",
+    "meaning": "n. [C] 領域",
+    "exampleSentence": "Most of the key speakers at this international conference are experts in the field of space travel.",
+    "translation": "這項國際會議中大多數重要的講者都是太空旅行領域的專家。",
+    "bold": "field",
+    "image": "B2L7_w13-1_114"
+  },
+  {
+    "number": "30",
+    "word": "philosophy",
+    "phonetic": "[fə`lɑsəfɪ]",
+    "meaning": "n. [U] 哲學",
+    "exampleSentence": "Studying philosophy helped Sarah learn more about herself.",
+    "translation": "研讀哲學幫助Sarah更了解自己。",
+    "bold": "philosophy",
+    "image": "B2L7_w14-1_114"
+  },
+  {
+    "number": "31",
+    "word": "launch",
+    "phonetic": "[lɔntʃ]",
+    "meaning": "vt. 發行",
+    "exampleSentence": "The company will launch their new product in France tomorrow.",
+    "translation": "明天這個公司將在法國發行他們的新產品。",
+    "bold": "launch",
+    "image": "B2L7_w15-1_114"
+  },
+  {
+    "number": "32",
+    "word": "launch",
+    "phonetic": "[lɔntʃ]",
+    "meaning": "vt. 發起；開始從事",
+    "exampleSentence": "The army launched a surprise attack on the enemy yesterday.",
+    "translation": "昨天這個軍隊對敵方發起一場突襲。",
+    "bold": "launched",
+    "image": "B2L7_w15-2_114"
+  },
+  {
+    "number": "33",
+    "word": "collection",
+    "phonetic": "[kə`lɛkʃən]",
+    "meaning": "n. [C] 一堆、群、批⋯⋯等",
+    "exampleSentence": "During the sale at the furniture store, a huge collection of tables and chairs was on display outside the door.",
+    "translation": "這間家具店的特價期間，有一大批桌椅在門外展示。",
+    "bold": "collection",
+    "image": "B2L7_w16-1_114"
+  },
+  {
+    "number": "34",
+    "word": "collection",
+    "phonetic": "[kə`lɛkʃən]",
+    "meaning": "n. [C] 收藏品",
+    "exampleSentence": "Megan has a large private collection of Spider-man comic books.",
+    "translation": "Megan有一大批蜘蛛人漫畫書的私人收藏。",
+    "bold": "collection",
+    "image": "B2L7_w16-2_114"
+  },
+  {
+    "number": "35",
+    "word": "collect",
+    "phonetic": "[kə`lɛkt]",
+    "meaning": "vt. 收集；收取",
+    "exampleSentence": "We collected water samples from different rivers for our research.",
+    "translation": "我們從不同的河流收集了河水樣本做研究。",
+    "bold": "collected",
+    "image": "B2L7_w16-3_114"
+  },
+  {
+    "number": "36",
+    "word": "numerous",
+    "phonetic": "[`njumərəs]",
+    "meaning": "adj. 許多的",
+    "exampleSentence": "There are numerous hotels along the coast, so it won’t be hard to find a place to stay.",
+    "translation": "沿著海岸有許多飯店，所以要找到地方留宿並不難。",
+    "bold": "numerous",
+    "image": "B2L7_w17-1_114"
+  },
+  {
+    "number": "37",
+    "word": "celebrity",
+    "phonetic": "[sə`lɛbrətɪ]",
+    "meaning": "n. [C] 名人",
+    "exampleSentence": "All the leading characters became international celebrities after the TV drama was broadcast worldwide.",
+    "translation": "這齣電視劇在全世界播出後，裡面所有的主角都變成了國際名人。",
+    "bold": "celebrities",
+    "image": "B2L7_w18-1_114"
+  },
+  {
+    "number": "38",
+    "word": "fascination",
+    "phonetic": "[ˏfæsṇ`eʃən]",
+    "meaning": "n. [U] 著迷",
+    "exampleSentence": "Tina watched in fascination as the movie went on.",
+    "translation": "Tina隨著電影的播映看得入迷。",
+    "bold": "fascination",
+    "image": "B2L7_w19-1_114"
+  },
+  {
+    "number": "39",
+    "word": "fascination",
+    "phonetic": "[ˏfæsṇ`eʃən]",
+    "meaning": "n. usually sing. 吸引力",
+    "exampleSentence": "Pandas have always held a fascination for Anna, so a trip to the zoo was well worth it for her.",
+    "translation": "熊貓對Anna總有一股吸引力，所以動物園之旅對她來說很值得。",
+    "bold": "fascination",
+    "image": "B2L7_w19-2_114"
+  },
+  {
+    "number": "40",
+    "word": "fascinate",
+    "phonetic": "[`fæsṇˏet]",
+    "meaning": "vt. 使人著迷；吸引",
+    "exampleSentence": "Amy was absolutely fascinated by the TV talk show; she didn’t even hear the telephone ring.",
+    "translation": "Amy深深著迷於這個電視脫口秀；她甚至沒有聽到電話響。",
+    "bold": "fascinated",
+    "image": "B2L7_w19-3_114"
+  },
+  {
+    "number": "41",
+    "word": "fiction",
+    "phonetic": "[`fɪkʃən]",
+    "meaning": "n. [U] 小說",
+    "exampleSentence": "Pride and Prejudice is one of the most famous examples of romantic fiction.",
+    "translation": "《傲慢與偏見》是愛情小說中最著名的例子之一。",
+    "bold": "fiction",
+    "image": "B2L7_w20-1_114"
+  },
+  {
+    "number": "42",
+    "word": "discuss",
+    "phonetic": "[dɪ`skʌs]",
+    "meaning": "vt. 探討；闡述",
+    "exampleSentence": "This topic will be discussed in detail in the next chapter.",
+    "translation": "這個主題將會於下個章節被仔細探討。",
+    "bold": "discussed",
+    "image": "B2L7_w21-1_114"
+  },
+  {
+    "number": "43",
+    "word": "discuss",
+    "phonetic": "[dɪ`skʌs]",
+    "meaning": "vt. 討論",
+    "exampleSentence": "Eva made a decision after discussing her ideas with her friends.",
+    "translation": "Eva和她的朋友們討論過她的想法後做了決定。",
+    "bold": "discussing",
+    "image": "B2L7_w21-2_114"
+  },
+  {
+    "number": "44-1",
+    "word": "discussion",
+    "phonetic": "[dɪ`skʌʃən]",
+    "meaning": "n. [C, U] 討論",
+    "exampleSentence": "The couple had a long discussion about the possibility of moving to a different city. They talked for hours.",
+    "translation": "這對情侶對於搬去一個不同城市的可能性，討論了很久。他們談了好幾個小時。",
+    "bold": "discussion",
+    "image": "B2L7_w21-3_114"
+  },
+  {
+    "number": "44-2",
+    "word": "discussion",
+    "phonetic": "[dɪ`skʌʃən]",
+    "meaning": "n. [C, U] 討論",
+    "exampleSentence": "The matter is still under discussion, so everyone has a chance to voice his or her opinion before we decide.",
+    "translation": "這件事仍然在討論中，所以每個人都有機會在我們決定之前表達他或她的看法。",
+    "bold": "discussion",
+    "image": "B2L7_w21-4_114"
+  },
+  {
+    "number": "46",
+    "word": "method",
+    "phonetic": "[`mɛθəd]",
+    "meaning": "n. [C] 方式",
+    "exampleSentence": "Ben adopted an effective method of studying and got good grades on this exam.",
+    "translation": "Ben採取了一個有效的讀書方式，並在這次考試中得到好成績。",
+    "bold": "method",
+    "image": "B2L7_w22-1_114"
+  }
+]
